@@ -1,0 +1,34 @@
+README for final project
+
+List of enhansments:
+
+
+- Tests with pytest
+
+- Possibility to select number of items and move them together
+
+- Support cut/copy/paste
+
+- Import to jpeg supports figures that outside of canvas
+
+- Cursor changes when hovering over and moving selected items
+
+- Possibility to change attributes like color, pen width, of multiple selected items  
+
+- Indication for current color. The word 'color' above the button colors changes its' color according to the selected color
+
+- when text is selected, there is indication for its' font family and font size and color
+
+- when shape is selected, there is indication for its' color and pen width
+
+- when creating shapes ,using drag to control the size of shapes that are not polygon or free line
+
+- Selection of tools or actions buttons changes the color of the button, to keep track on the tool that is being used
+
+- save the file with ctrl-s
+
+- button for creation of a new file
+
+- name of the file is presented at the top
+
+- Usage of inheritance
